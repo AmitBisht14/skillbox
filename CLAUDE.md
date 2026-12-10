@@ -1,0 +1,41 @@
+# CLAUDE.md
+
+Guidance for Claude Code sessions working in this repository.
+
+## What this repo is
+
+`skillbox` holds Amit's Claude skills: coding standards, turning data into fact
+sheets, quick analyses and similar everyday workflows. The same skills are also
+used in Amit's application. Work here is done in cloud sessions, not on a local
+clone.
+
+## Commit identity (mandatory)
+
+Every commit must be authored as Amit, so it counts on his GitHub graph.
+Before the first commit in a session, run:
+
+```bash
+git config user.name "AmitBisht14"
+git config user.email "ammubisht9@gmail.com"
+```
+
+Then check both values before committing.
+
+- Never commit as Claude or with `noreply@anthropic.com`.
+- Don't pass a different `--author`.
+- Don't add `Co-Authored-By:`, `Claude-Session:`, "Generated with Claude" or any
+  other AI attribution to commit messages. Describe only the change.
+
+## Layout
+
+```
+skills/
+  <skill-name>/
+    SKILL.md        # required: YAML front matter (name, description) + instructions
+    scripts/        # optional helper scripts
+    references/     # optional reference docs loaded on demand
+```
+
+- One folder per skill, named in lowercase kebab-case, matching the `name` in
+  its `SKILL.md` front matter.
+- Keep the `description` specific about when the skill should trigger.
