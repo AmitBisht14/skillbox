@@ -1,0 +1,12 @@
+{
+  "name": "amit-skills",
+  "owner": { "name": "AmitBisht14" },
+  "description": "Amit's agent skills",
+  "plugins": [
+    {
+      "name": "skillbox",
+      "source": "./",
+      "description": "Amit's agent skills: coding standards and everyday workflows"
+    }
+  ]
+}
