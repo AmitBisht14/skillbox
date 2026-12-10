@@ -32,6 +32,7 @@ Then check both values before committing.
 - Never credit any coding tool or AI. No `Co-Authored-By:`, `Claude-Session:`,
   "Generated with ...", "Done by Claude" or similar lines, and no mention of
   the tool used to make the change.
+- The same no-credit rule applies to pull request titles and descriptions.
 
 ## Layout
 
