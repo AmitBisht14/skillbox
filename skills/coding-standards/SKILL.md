@@ -1,78 +1,54 @@
 ---
 name: coding-standards
-description: Coding standards that prevent common AI coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, keep comments minimal, surface assumptions, and define verifiable success criteria.
+description: Rules for writing, reviewing, or refactoring code. Use for any code change to keep it simple, scoped to the request, lightly commented, and verified against clear success criteria.
 license: MIT
 ---
 
 # Coding Standards
 
-Guidelines that prevent the most common mistakes AI agents make when writing code.
+Follow these rules for every code change. For trivial tasks, apply them with judgment: they favor correctness over speed.
 
-**Tradeoff:** These guidelines favor caution over speed. For trivial tasks, use judgment.
+## 1. Clarify before coding
 
-## 1. Think Before Coding
+- State your assumptions before you implement.
+- If the request has more than one reasonable reading, list the readings and ask which one is meant. Don't pick one silently.
+- If something is unclear, stop, name exactly what is unclear, and ask.
+- If a simpler approach than the one requested exists, say so before you build.
 
-**Don't assume. Don't hide confusion. Surface tradeoffs.**
+## 2. Write the minimum code
 
-Before implementing:
-- State your assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them. Don't pick silently.
-- If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop. Name what's confusing. Ask.
+- Build only what was asked. No extra features, options, or configuration.
+- Don't add an abstraction for code used in one place.
+- Don't handle errors that cannot occur.
+- If the solution could be much shorter, rewrite it shorter.
+- Check: would a senior engineer call this overcomplicated? If yes, simplify.
 
-## 2. Simplicity First
+## 3. Keep comments minimal
 
-**Minimum code that solves the problem. Nothing speculative.**
+- Make code self-explanatory through clear names and small functions.
+- Comment only what the code cannot show: why a choice was made, a workaround, a constraint, or a non-obvious edge case.
+- Keep each comment to one short line.
+- Never restate what the code does.
+- Never leave commented-out code, change notes ("fixed bug", "added this"), or history in comments. That belongs in commits.
+- Don't add docstrings or headers to code outside the change.
 
-- No features beyond what was asked.
-- No abstractions for single-use code.
-- No "flexibility" or "configurability" that wasn't requested.
-- No error handling for impossible scenarios.
-- If you write 200 lines and it could be 50, rewrite it.
+## 4. Change only what the task needs
 
-Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify.
+- Every changed line must trace to the request.
+- Don't reformat, rename, refactor, or "improve" code outside the change.
+- Match the existing style, even if you would write it differently.
+- Remove imports, variables, and functions that your change made unused.
+- Leave pre-existing dead code in place; mention it instead of deleting it.
 
-## 3. Minimal Comments
+## 5. Define success and verify it
 
-**Let the code explain itself. Comment only what it can't.**
-
-- Prefer clear names and small functions over explanatory comments.
-- Add a comment only for the non-obvious: why a choice was made, a workaround, a constraint, or a surprising edge case.
-- Keep comments to one short line where possible.
-- Never restate what the code does (`// increment i`, `# loop over users`).
-- No commented-out code, change logs, or notes like "added this" or "fixed bug" in comments. That history belongs in commits.
-- Don't add docstrings or headers to code you didn't otherwise need to touch.
-
-## 4. Surgical Changes
-
-**Touch only what you must. Clean up only your own mess.**
-
-When editing existing code:
-- Don't "improve" adjacent code, comments, or formatting.
-- Don't refactor things that aren't broken.
-- Match existing style, even if you'd do it differently.
-- If you notice unrelated dead code, mention it. Don't delete it.
-
-When your changes create orphans:
-- Remove imports, variables, and functions that YOUR changes made unused.
-- Don't remove pre-existing dead code unless asked.
-
-The test: every changed line should trace directly to the user's request.
-
-## 5. Goal-Driven Execution
-
-**Define success criteria. Loop until verified.**
-
-Turn tasks into verifiable goals:
-- "Add validation" → "Write tests for invalid inputs, then make them pass"
-- "Fix the bug" → "Write a test that reproduces it, then make it pass"
-- "Refactor X" → "Ensure tests pass before and after"
-
-For multi-step tasks, state a brief plan:
-```
-1. [Step] → verify: [check]
-2. [Step] → verify: [check]
-3. [Step] → verify: [check]
-```
-
-Strong success criteria let you work independently. Weak criteria ("make it work") need constant clarification.
+- Turn the task into a check you can run:
+  - "Add validation" → write tests for invalid inputs, then make them pass.
+  - "Fix the bug" → write a test that reproduces it, then make it pass.
+  - "Refactor X" → make sure the tests pass before and after.
+- For multi-step tasks, state a short plan first, with a check for each step:
+  ```
+  1. [Step] → verify: [check]
+  2. [Step] → verify: [check]
+  ```
+- Don't call the task done until every check passes.
