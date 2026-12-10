@@ -23,8 +23,15 @@ Then check both values before committing.
 
 - Never commit as Claude or with `noreply@anthropic.com`.
 - Don't pass a different `--author`.
-- Don't add `Co-Authored-By:`, `Claude-Session:`, "Generated with Claude" or any
-  other AI attribution to commit messages. Describe only the change.
+
+## Commit messages (mandatory)
+
+- Keep them minimal: a short summary line, plus a brief body only when the
+  change needs explaining.
+- Describe only the changes in that commit, nothing else.
+- Never credit any coding tool or AI. No `Co-Authored-By:`, `Claude-Session:`,
+  "Generated with ...", "Done by Claude" or similar lines, and no mention of
+  the tool used to make the change.
 
 ## Layout
 
