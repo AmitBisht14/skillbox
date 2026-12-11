@@ -55,6 +55,4 @@ Follow these rules for every code change. For trivial tasks, apply them with jud
 
 ## 6. Name branches by the change
 
-- Never prefix a branch with a tool or agent name, such as `claude/`, `cursor/`, `codex/`, or `copilot/`.
-- If the repo defines a branch naming convention (in its README, CONTRIBUTING, AGENTS.md, or similar), follow it.
-- Otherwise use a short, lowercase, kebab-case name that says what the change does, for example `fix-login-timeout` or `add-csv-export`.
+- Follow the `git-conventions` skill for branch names, commit messages and pull requests.
