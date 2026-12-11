@@ -52,7 +52,3 @@ Follow these rules for every code change. For trivial tasks, apply them with jud
   2. [Step] → verify: [check]
   ```
 - Don't call the task done until every check passes.
-
-## 6. Name branches by the change
-
-- Follow the `git-conventions` skill for branch names, commit messages and pull requests.
