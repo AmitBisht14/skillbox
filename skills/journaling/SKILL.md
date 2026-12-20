@@ -40,6 +40,8 @@ Default question flow for a daily reflection. Adapt the wording and order to the
 - Write in the first person, in the user's voice and tone. Reuse their words and phrases.
 - Use only what the user said. Never invent events, feelings, people, or details.
 - Write in the language the user answered in, unless they ask otherwise.
+- Write as if on the entry's own day: for an entry about yesterday, say "today", not "yesterday", because the reader will see it under that day's date.
+- Make it flow like a diary, not a list of facts. Join the answers into connected sentences with simple linking words ("after", "later", "still"), but don't add feelings or reasons the user didn't give.
 - Keep it readable and honest, not flowery. Usually 150-300 words, shorter if the answers were short.
 - Use this format, and leave out any section the user gave nothing for:
 
