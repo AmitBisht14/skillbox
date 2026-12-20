@@ -47,3 +47,5 @@ skills/
 - One folder per skill, named in lowercase kebab-case, matching the `name` in
   its `SKILL.md` front matter.
 - Keep the `description` specific about when the skill should trigger.
+- Commit only skill files. Keep evals, test cases, test results and skill
+  workspaces out of the repo.
