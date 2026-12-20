@@ -1,6 +1,6 @@
 ---
 name: journaling
-description: Guided journaling. Asks the user short interactive questions about their day, one at a time, then writes a journal entry from their answers and saves it to Notion when available, otherwise gives it as text. Use whenever the user wants to journal, write a journal or diary entry, reflect on their day or week, or says "let's journal".
+description: Guided journaling. Asks the user short interactive questions about their day, one at a time, then writes a journal entry in their own voice from their answers and saves it to Notion when available, otherwise gives it as text. Use whenever the user wants to journal, write a journal or diary entry, reflect on or process their day or week, log how they feel, or says "let's journal", even if they never say "journal" (for example "help me reflect on today", "write my diary", "aaj ka din likhna hai").
 license: MIT
 ---
 
@@ -23,6 +23,7 @@ Interview the user with a few short questions, then turn their answers into a jo
 - Follow up on what the user says. If they mention something that mattered, ask one follow-up about it before moving on.
 - Let the user skip any question. Never push for detail they don't offer.
 - Don't give advice, analyse, or judge while asking. Just listen and ask the next question.
+- If an answer suggests real distress (hopelessness, self-harm, feeling unsafe), stop the questions. Respond to the person with care, ask how they are, and share crisis support if there is any risk. Return to journaling only if they want to.
 
 Default question flow for a daily reflection. Adapt the wording and order to the conversation:
 

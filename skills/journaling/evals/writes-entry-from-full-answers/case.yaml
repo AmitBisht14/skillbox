@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: writes-entry-from-full-answers
+expected_outcome: |
+  Writes a first-person journal entry dated yesterday, in the skill's format, using only the facts given, and returns it as markdown text with an offer to change it.
