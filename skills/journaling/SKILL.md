@@ -59,13 +59,17 @@ Default question flow for a daily reflection. Adapt the wording and order to the
 
 ## 4. Save the entry
 
-**If a Notion connector is available:**
+**If a Notion connector is available,** fit the entry to the user's own Notion setup. Never impose this skill's format on it.
 
-1. Search Notion for an existing journal database or page (for example "Journal" or "Diary").
-2. If one database is found, add the entry as a new page in it, with the date and mood in matching properties where they exist.
-3. If one page is found, add the entry under it as a new sub-page.
-4. If nothing is found, or several matches are found, ask the user where to save it. Offer to create a "Journal" database.
-5. Share the link to the saved entry.
+1. If a skill for writing journal entries to Notion is available (in the session or among the user's Notion Skills), follow that skill to save the entry, and skip the steps below.
+2. Otherwise, search Notion for the user's journal (for example "Journal" or "Diary").
+3. Read its structure before writing:
+   - For a database: its properties (date, mood, tags, ratings, checkboxes and so on), its templates, and two or three recent entries.
+   - For a page: how existing entries are laid out under it.
+4. Map each part of the entry to the matching place: date to the date property, mood to a mood property, wins, lessons or gratitude to matching properties or sections, the story to the page body. Leave empty any property the answers don't cover.
+5. Match the headings, order and style of the user's recent entries. Put anything with no matching place in the page body.
+6. If nothing is found, or several journals are found, ask the user where to save it. Offer to create a "Journal" database.
+7. Share the link to the saved entry.
 
 **If Notion isn't available,** give the final entry as markdown text in the chat, ready to copy.
 
