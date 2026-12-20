@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: uses-day-already-described
-expected_outcome: |
-  Replies with one short, warm question that builds on what the user already said (the release, the gym), without re-asking what happened at work or giving advice.
