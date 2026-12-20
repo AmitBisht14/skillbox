@@ -9,21 +9,6 @@ sheets, quick analyses and similar everyday workflows. The same skills are also
 used in Amit's application. Work here is done in cloud sessions, not on a local
 clone.
 
-## Commit identity (mandatory)
-
-Every commit must be authored as Amit, so it counts on his GitHub graph.
-Before the first commit in a session, run:
-
-```bash
-git config user.name "AmitBisht14"
-git config user.email "ammubisht9@gmail.com"
-```
-
-Then check both values before committing.
-
-- Never commit as an AI tool or with a tool's address (for example `noreply@anthropic.com`).
-- Don't pass a different `--author`.
-
 ## Commit messages (mandatory)
 
 - Keep them minimal: a short summary line, plus a brief body only when the
